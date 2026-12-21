@@ -27,9 +27,8 @@ Hey, I'm **Arun**.
 
 A 2nd-year B.Tech CSE student at SRMIST, Chennai. I enjoy creating digital products, experimenting with technology and solving problems through code.
 
-Not limited to just development — I also explore design, video editing, creative projects and startup ideas.
+Not limited to just development, I also explore design, video editing, creative projects and startup ideas.
 
-- Building [KnotSpot](https://knotspot.online/), a student social platform.
 - Working on freelance projects for real clients.
 - Exploring new technologies and participating in hackathons.
 - Always have another idea waiting to be built.
