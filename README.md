@@ -1,138 +1,218 @@
 
+<!--
+  ARUN MOHAN — PROFILE README
+  Replace your existing README.md with this file.
+-->
+
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:080D13,100:10252C&height=12" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&color=0:080D18,45:10253A,100:063F55&height=190&section=header&text=ARUN%20MOHAN&fontSize=58&fontColor=EAFBFF&fontAlignY=42&desc=FULL%20STACK%20DEVELOPER%20%2F%2F%20PRODUCT%20BUILDER&descSize=14&descColor=55DDF5&descAlignY=67&animation=fadeIn" />
 
 <br/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Space+Mono&weight=700&size=38&duration=2500&pause=1000&color=64F6E5&center=true&vCenter=true&width=650&height=65&lines=ARUN+MOHAN.;NOT+JUST+ANOTHER+DEVELOPER.;IDEAS+INTO+REALITY." />
-
-<p>
-  <samp>FULL-STACK DEVELOPER &nbsp;·&nbsp; CREATOR &nbsp;·&nbsp; BUILDER</samp>
-</p>
-
-<img src="https://img.shields.io/badge/STATUS-BUILDING-64F6E5?style=flat-square&labelColor=080D13" />
-<img src="https://img.shields.io/badge/LOCATION-INDIA-64F6E5?style=flat-square&labelColor=080D13" />
-<img src="https://img.shields.io/badge/EDITION-2026-64F6E5?style=flat-square&labelColor=080D13" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=15&duration=2800&pause=900&color=55DDF5&center=true&vCenter=true&width=650&lines=I+turn+ideas+into+working+products.;Building+KnotSpot+%E2%80%94+one+feature+at+a+time.;Web+development+%C2%B7+Design+%C2%B7+Creative+technology.;Always+building+something+new." />
 
 <br/><br/>
+
+<a href="https://knotspot.online/">
+<img src="https://img.shields.io/badge/EXPLORE_MY_WORK-55DDF5?style=for-the-badge&logo=googlechrome&logoColor=07111C" />
+</a>
+<a href="https://www.linkedin.com/in/arun-mohan-71b53a380/">
+<img src="https://img.shields.io/badge/LET'S_CONNECT-17283C?style=for-the-badge&logo=linkedin&logoColor=55DDF5" />
+</a>
+<a href="mailto:arunmohankrl@gmail.com">
+<img src="https://img.shields.io/badge/EMAIL_ME-17283C?style=for-the-badge&logo=gmail&logoColor=55DDF5" />
+</a>
 
 </div>
 
 ---
 
-### `01` — THE HUMAN BEHIND THE CODE
+### 01 — A LITTLE ABOUT ME
 
-Hey, I'm **Arun**.
+```ts
+const arun = {
+  education: "B.Tech CSE · SRMIST Chennai",
+  year: "2nd Year",
+  role: "Developer & Independent Builder",
 
-A 2nd-year B.Tech CSE student at SRMIST, Chennai. I enjoy creating digital products, experimenting with technology and solving problems through code.
+  interests: [
+    "Full-stack development",
+    "Product design & UI/UX",
+    "Startups & entrepreneurship",
+    "Creative technology"
+  ],
 
-Not limited to just development, I also explore design, video editing, creative projects and startup ideas.
+  currentlyBuilding: "KnotSpot",
 
-- Working on freelance projects for real clients.
-- Exploring new technologies and participating in hackathons.
-- Always have another idea waiting to be built.
+  philosophy: "Build useful things. Keep improving."
+};
+```
 
-### `02` — MY DIGITAL TOOLBOX
+Hey! I'm Arun. I enjoy taking ideas from a random thought to a working product.
+
+I've built student-focused platforms, client websites, experimented with blockchain-based applications and participated in multiple hackathons.
+
+Outside development, I also enjoy video editing, creative design and exploring the business side of technology.
+
+---
+
+### 02 — MY TOOLKIT
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=js,ts,python,c,react,nextjs,tailwind,html,css&theme=dark&perline=9" />
+**LANGUAGES**
+
+<img src="https://skillicons.dev/icons?i=js,ts,python,c&theme=dark" />
 
 <br/><br/>
 
-<img src="https://skillicons.dev/icons?i=supabase,firebase,django,postgres,git,github,vercel,figma,vscode&theme=dark&perline=9" />
+**FRONTEND & DESIGN**
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind,figma&theme=dark" />
+
+<br/><br/>
+
+**BACKEND & DATABASE**
+
+<img src="https://skillicons.dev/icons?i=supabase,firebase,django,postgres&theme=dark" />
+
+<br/><br/>
+
+**DEVELOPER TOOLS**
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,vercel&theme=dark" />
 
 </div>
 
-### `03` — THINGS I'VE PUT INTO THE WORLD
+---
+
+### 03 — THINGS I'VE BUILT
 
 <table>
 <tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**01 / KNOTSPOT**
+<a href="https://knotspot.online/">
+<img width="100%" src="https://image.thum.io/get/width/700/crop/420/noanimate/https://knotspot.online/" />
+</a>
 
-A student social platform built to bring people together.
+**01. KNOTSPOT**
 
-[EXPLORE ↗](https://knotspot.online/)
+A student social platform built to help college students connect, interact and find communities.
 
-</td>
-<td width="50%">
+`React` `Django` `Supabase`
 
-**02 / ANONVOTE**
-
-Blockchain-based voting for small-scale elections.
-
-[EXPLORE ↗](https://anon-vote-ikac.vercel.app/)
+<a href="https://knotspot.online/">↗ VISIT PROJECT</a>
 
 </td>
-</tr>
-<tr>
-<td width="50%">
+<td width="50%" valign="top">
 
-**03 / FOREIGN LANGUAGE ACADEMY**
+**02. CIVICEYE**
 
-A website built for a language academy.
+A civic-tech platform connecting citizens and authorities to report, track and resolve public infrastructure issues.
 
-[EXPLORE ↗](https://foreignlanguageacademy.co.in/)
+`Next.js` `Supabase` `AI`
 
-</td>
-<td width="50%">
+**03. ANONVOTE**
 
-**04 / THE LIVING HOOD**
+A blockchain-based voting platform for small-scale elections, including college elections.
 
-An e-commerce experience for terrariums.
+`Web Development` `Blockchain`
 
-[EXPLORE ↗](https://terrerium-store.vercel.app/)
+<a href="https://anon-vote-ikac.vercel.app/">↗ VISIT PROJECT</a>
 
 </td>
 </tr>
 <tr>
-<td colspan="2" align="center">
+<td width="50%" valign="top">
 
-**05 / TAJ MAHAL PRODUCTS**
+<a href="https://foreignlanguageacademy.co.in/">
+<img width="100%" src="https://image.thum.io/get/width/700/crop/420/noanimate/https://foreignlanguageacademy.co.in/" />
+</a>
 
-[VISIT PROJECT ↗](https://tajmahal-products.vercel.app/)
+**04. FOREIGN LANGUAGE ACADEMY**
+
+A modern website for a foreign language learning institution.
+
+`Next.js` `TypeScript` `Framer Motion`
+
+<a href="https://foreignlanguageacademy.co.in/">↗ VISIT PROJECT</a>
+
+</td>
+<td width="50%" valign="top">
+
+<a href="https://terrerium-store.vercel.app/">
+<img width="100%" src="https://image.thum.io/get/width/700/crop/420/noanimate/https://terrerium-store.vercel.app/" />
+</a>
+
+**05. THE LIVING HOOD**
+
+An e-commerce experience focused on terrariums and living creations.
+
+`React` `Web Development` `E-commerce`
+
+<a href="https://terrerium-store.vercel.app/">↗ VISIT PROJECT</a>
 
 </td>
 </tr>
 </table>
 
-### `04` — THE ACTIVITY LOG
+**MORE CLIENT WORK**
+
+<a href="https://tajmahal-products.vercel.app/">Taj Mahal Products ↗</a> &nbsp; · &nbsp;
+<a href="https://github.com/Arunmohankml/Pavithra-Mohan-portfolio">Pavithra Mohan Portfolio ↗</a>
+
+---
+
+### 04 — GITHUB INSIGHTS
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Arunmohankml&show_icons=true&hide_border=true&bg_color=080D13&title_color=64F6E5&icon_color=64F6E5&text_color=CDD6DF" width="49%" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Arunmohankml&show_icons=true&hide_border=true&bg_color=080D18&title_color=55DDF5&icon_color=7B8CFF&text_color=DCE8F5&rank_icon=github" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arunmohankml&layout=compact&hide_border=true&bg_color=080D13&title_color=64F6E5&text_color=CDD6DF" width="41%" />
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Arunmohankml&layout=compact&hide_border=true&bg_color=080D18&title_color=55DDF5&text_color=DCE8F5" />
 
-<br/>
+<br/><br/>
 
-<img src="https://streak-stats.demolab.com?user=Arunmohankml&hide_border=true&background=080D13&ring=64F6E5&fire=64F6E5&currStreakLabel=64F6E5&sideLabels=CDD6DF&dates=7A8996" width="75%" />
+<img width="75%" src="https://streak-stats.demolab.com?user=Arunmohankml&hide_border=true&background=080D18&ring=55DDF5&fire=7B8CFF&currStreakLabel=55DDF5&sideLabels=DCE8F5&dates=8292A8" />
 
 </div>
 
-### `05` — FIND ME OUTSIDE GITHUB
+---
+
+### 05 — CONTRIBUTION MAP
 
 <div align="center">
 
-<a href="https://www.linkedin.com/in/arun-mohan-71b53a380/">
-<img src="https://img.shields.io/badge/LINKEDIN-64F6E5?style=for-the-badge&logo=linkedin&logoColor=080D13"/>
-</a>
-<a href="https://knotspot.online/">
-<img src="https://img.shields.io/badge/KNOTSPOT-64F6E5?style=for-the-badge&logo=googlechrome&logoColor=080D13"/>
-</a>
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=Arunmohankml&bg_color=080D18&color=55DDF5&line=527BFF&point=FFFFFF&area=true&hide_border=true&custom_title=THE%20BUILDING%20TIMELINE" />
+
+</div>
+
+---
+
+### 06 — ELSEWHERE ON THE INTERNET
+
+<div align="center">
+
 <a href="https://github.com/Arunmohankml">
-<img src="https://img.shields.io/badge/GITHUB-64F6E5?style=for-the-badge&logo=github&logoColor=080D13"/>
+<img src="https://img.shields.io/badge/GITHUB-101B2B?style=for-the-badge&logo=github&logoColor=FFFFFF" />
+</a>
+
+<a href="https://www.linkedin.com/in/arun-mohan-71b53a380/">
+<img src="https://img.shields.io/badge/LINKEDIN-101B2B?style=for-the-badge&logo=linkedin&logoColor=55DDF5" />
+</a>
+
+<a href="https://knotspot.online/">
+<img src="https://img.shields.io/badge/KNOTSPOT-101B2B?style=for-the-badge&logo=googlechrome&logoColor=55DDF5" />
 </a>
 
 <br/><br/>
 
-<samp>MADE WITH CURIOSITY. POWERED BY COFFEE.</samp>
+<sub>DESIGNED AROUND CURIOSITY. BUILT WITH CODE.</sub>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:10252C,100:080D13&height=12" width="100%"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:063F55,50:10253A,100:080D18&height=110&section=footer" />
 
 </div>
